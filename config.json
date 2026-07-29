@@ -1,0 +1,22 @@
+{
+  "firmware": "OTA/HYP-LT-HT.bin",
+  "version": {
+    "major": 3,
+    "minor": 0,
+    "patch": 0
+  },
+  "concurrency": 2,
+  "scan_timeout": 10,
+  "macs": [
+    "a0:f2:62:ba:9a:2a",
+    "a0:f2:62:bb:86:06",
+    "a0:f2:62:bb:41:ea",
+    "a0:f2:62:bb:94:72",
+    "e8:3d:c1:60:85:52",
+    "a0:f2:62:bc:01:82",
+    "a0:f2:62:bb:2e:f6",
+    "44:1b:f6:3b:0f:f2",
+    "e8:3d:c1:60:85:56",
+    "a0:f2:62:bb:27:86"
+  ]
+}
